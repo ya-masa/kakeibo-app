@@ -1,0 +1,1 @@
+export const GAS_URL = "https://script.google.com/macros/s/AKfycbwh6se88G-J2AfQXpOwJTUQPTiPJbNj6Bof0qP5Ch6ljvbv_DNKbAYS0AVQ_dRzWv36/exec"
